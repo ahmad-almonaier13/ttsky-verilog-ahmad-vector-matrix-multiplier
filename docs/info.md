@@ -27,6 +27,7 @@ This project implements a 2x1 vector multiplied by a 2x2 matrix in Verilog.
 4. Observe `uo_out` and `uio_out` for expected outputs.  
 - Example test vectors: `(10,20), (0,0), (15,1), (5,5), (100,50)`  
 - Cocotb assertions compare the DUT outputs to expected results.
+- Do not forget to deploy pages for gds viewer to work.
 
 ## External hardware
 
